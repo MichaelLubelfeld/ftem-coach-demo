@@ -53,14 +53,14 @@
                 800: '#92400e',
               },
               ftem: {
-                f: '#3b82f6',
-                'f-light': '#dbeafe',
-                t: '#22c55e',
-                't-light': '#dcfce7',
-                e: '#a855f7',
-                'e-light': '#f3e8ff',
-                m: '#f97316',
-                'm-light': '#fff7ed',
+                sbp: '#3b82f6',
+                'sbp-light': '#dbeafe',
+                sbi: '#22c55e',
+                'sbi-light': '#dcfce7',
+                cfl: '#a855f7',
+                'cfl-light': '#f3e8ff',
+                pr: '#f97316',
+                'pr-light': '#fff7ed',
               },
               txt: {
                 900: '#111827',
@@ -94,8 +94,8 @@
       .pulse-dot { animation: pulse 1.5s ease-in-out infinite; }
       @keyframes pulse { 0%, 100% { opacity: 0.4; } 50% { opacity: 1; } }
       :focus-visible { outline: 2px solid #1e6fc8; outline-offset: 2px; }
-      .about-content { max-height: 0; overflow: hidden; transition: max-height 0.35s ease; }
-      .about-content.open { max-height: 600px; }
+      .about-content { max-height: 0; overflow: hidden; transition: max-height 0.5s ease; }
+      .about-content.open { max-height: 900px; }
       .sticky-bar { transform: translateY(100%); transition: transform 0.35s ease; }
       .sticky-bar.visible { transform: translateY(0); }
       @media print {
@@ -125,7 +125,7 @@
             </div>
             <div data-id="6">
                 <h1 data-id="7" class="text-lg font-bold leading-tight">FTEM Coach</h1>
-                <p data-id="8" class="text-xs text-brand-200 leading-tight hidden sm:block">AI-Assisted Observation &amp; Feedback — Conference Demo</p>
+                <p data-id="8" class="text-xs text-brand-200 leading-tight hidden sm:block">Florida Teacher Evaluation Model — Marzano Framework Demo</p>
             </div>
         </div>
         <button data-id="9" id="mobile-menu-btn" class="md:hidden p-2 rounded-lg hover:bg-navy-700 transition" aria-label="Open mobile menu">
@@ -150,207 +150,218 @@
         <div data-id="18" id="mobile-samples" class="flex flex-col gap-2 mb-6"></div>
         <div data-id="19" class="bg-navy-700 rounded-xl p-4">
             <h3 data-id="20" class="text-white font-semibold text-sm mb-2">FTEM Quick Reference</h3>
-            <div data-id="21" class="text-brand-200 text-xs space-y-1">
-                <div data-id="22" class="flex justify-between"><span data-id="23" class="font-medium text-blue-300">F</span><span data-id="24">Culture &amp; Equity</span><span data-id="25">1–4</span></div>
-                <div data-id="26" class="flex justify-between"><span data-id="27" class="font-medium text-green-300">T</span><span data-id="28">Instruction</span><span data-id="29">1–4</span></div>
-                <div data-id="30" class="flex justify-between"><span data-id="31" class="font-medium text-purple-300">E</span><span data-id="32">Participation</span><span data-id="33">1–4</span></div>
-                <div data-id="34" class="flex justify-between"><span data-id="35" class="font-medium text-orange-300">M</span><span data-id="36">Classroom Systems</span><span data-id="37">1–4</span></div>
+            <p data-id="21" class="text-brand-200 text-[10px] mb-2 italic">Florida Teacher Evaluation Model — Marzano Focused Framework</p>
+            <div data-id="22" class="text-brand-200 text-xs space-y-1">
+                <div data-id="23" class="flex justify-between"><span data-id="24" class="font-medium text-blue-300">SBP</span><span data-id="25">Standards-Based Planning</span><span data-id="26">0–4</span></div>
+                <div data-id="27" class="flex justify-between"><span data-id="28" class="font-medium text-green-300">SBI</span><span data-id="29">Standards-Based Instruction</span><span data-id="30">0–4</span></div>
+                <div data-id="31" class="flex justify-between"><span data-id="32" class="font-medium text-purple-300">CFL</span><span data-id="33">Conditions for Learning</span><span data-id="34">0–4</span></div>
+                <div data-id="35" class="flex justify-between"><span data-id="36" class="font-medium text-orange-300">PR</span><span data-id="37">Professional Responsibilities</span><span data-id="38">0–4</span></div>
             </div>
         </div>
     </div>
 
     <!-- MAIN LAYOUT -->
-    <div data-id="38" class="flex flex-1 overflow-hidden">
+    <div data-id="39" class="flex flex-1 overflow-hidden">
 
         <!-- LEFT SIDEBAR -->
-        <aside data-id="39" id="left-sidebar" class="hidden md:flex flex-col w-[260px] min-w-[260px] bg-navy-900 text-white overflow-y-auto scrollbar-thin no-print">
-            <div data-id="40" class="p-4">
+        <aside data-id="40" id="left-sidebar" class="hidden md:flex flex-col w-[260px] min-w-[260px] bg-navy-900 text-white overflow-y-auto scrollbar-thin no-print">
+            <div data-id="41" class="p-4">
                 <!-- STEP TRACKER -->
-                <h2 data-id="41" class="text-xs font-semibold uppercase tracking-wider text-brand-300 mb-3">Workflow Steps</h2>
-                <div data-id="42" id="step-tracker" class="flex flex-col gap-2 mb-6">
-                    <button data-id="43" data-step="1" class="step-btn flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium transition text-left w-full step-active" aria-label="Step 1: Select or Paste">
-                        <span data-id="44" class="w-7 h-7 rounded-lg flex items-center justify-center text-xs font-bold flex-shrink-0 bg-white/20">1</span>
-                        <span data-id="45">Select / Paste</span>
+                <h2 data-id="42" class="text-xs font-semibold uppercase tracking-wider text-brand-300 mb-3">Workflow Steps</h2>
+                <div data-id="43" id="step-tracker" class="flex flex-col gap-2 mb-6">
+                    <button data-id="44" data-step="1" class="step-btn flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium transition text-left w-full step-active" aria-label="Step 1: Select or Paste">
+                        <span data-id="45" class="w-7 h-7 rounded-lg flex items-center justify-center text-xs font-bold flex-shrink-0 bg-white/20">1</span>
+                        <span data-id="46">Select / Paste</span>
                     </button>
-                    <button data-id="46" data-step="2" class="step-btn flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium transition text-left w-full step-inactive" aria-label="Step 2: Analyze">
-                        <span data-id="47" class="w-7 h-7 rounded-lg flex items-center justify-center text-xs font-bold flex-shrink-0 bg-white/10">2</span>
-                        <span data-id="48">Analyze</span>
+                    <button data-id="47" data-step="2" class="step-btn flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium transition text-left w-full step-inactive" aria-label="Step 2: Analyze">
+                        <span data-id="48" class="w-7 h-7 rounded-lg flex items-center justify-center text-xs font-bold flex-shrink-0 bg-white/10">2</span>
+                        <span data-id="49">Analyze</span>
                     </button>
-                    <button data-id="49" data-step="3" class="step-btn flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium transition text-left w-full step-inactive" aria-label="Step 3: Review">
-                        <span data-id="50" class="w-7 h-7 rounded-lg flex items-center justify-center text-xs font-bold flex-shrink-0 bg-white/10">3</span>
-                        <span data-id="51">Review</span>
+                    <button data-id="50" data-step="3" class="step-btn flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium transition text-left w-full step-inactive" aria-label="Step 3: Review">
+                        <span data-id="51" class="w-7 h-7 rounded-lg flex items-center justify-center text-xs font-bold flex-shrink-0 bg-white/10">3</span>
+                        <span data-id="52">Review</span>
                     </button>
-                    <button data-id="52" data-step="4" class="step-btn flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium transition text-left w-full step-inactive" aria-label="Step 4: Export">
-                        <span data-id="53" class="w-7 h-7 rounded-lg flex items-center justify-center text-xs font-bold flex-shrink-0 bg-white/10">4</span>
-                        <span data-id="54">Export</span>
+                    <button data-id="53" data-step="4" class="step-btn flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium transition text-left w-full step-inactive" aria-label="Step 4: Export">
+                        <span data-id="54" class="w-7 h-7 rounded-lg flex items-center justify-center text-xs font-bold flex-shrink-0 bg-white/10">4</span>
+                        <span data-id="55">Export</span>
                     </button>
                 </div>
 
                 <!-- SAMPLES -->
-                <h2 data-id="55" class="text-xs font-semibold uppercase tracking-wider text-brand-300 mb-3">Quick Samples</h2>
-                <div data-id="56" id="sidebar-samples" class="flex flex-col gap-2 mb-6">
-                    <button data-id="57" data-sample="1" class="sample-btn text-left px-3 py-2 rounded-lg text-xs font-medium bg-navy-700 hover:bg-navy-600 transition">📝 Sample 1: Math – Algebra</button>
-                    <button data-id="58" data-sample="2" class="sample-btn text-left px-3 py-2 rounded-lg text-xs font-medium bg-navy-700 hover:bg-navy-600 transition">📝 Sample 2: ELA – Socratic Seminar</button>
-                    <button data-id="59" data-sample="3" class="sample-btn text-left px-3 py-2 rounded-lg text-xs font-medium bg-navy-700 hover:bg-navy-600 transition">📝 Sample 3: Science – Lab Inquiry</button>
-                    <button data-id="60" data-sample="custom" class="sample-btn text-left px-3 py-2 rounded-lg text-xs font-medium bg-navy-700 hover:bg-navy-600 transition">✏️ Paste Your Own</button>
+                <h2 data-id="56" class="text-xs font-semibold uppercase tracking-wider text-brand-300 mb-3">Quick Samples</h2>
+                <div data-id="57" id="sidebar-samples" class="flex flex-col gap-2 mb-6">
+                    <button data-id="58" data-sample="1" class="sample-btn text-left px-3 py-2 rounded-lg text-xs font-medium bg-navy-700 hover:bg-navy-600 transition">📝 Sample 1: Math – Algebra</button>
+                    <button data-id="59" data-sample="2" class="sample-btn text-left px-3 py-2 rounded-lg text-xs font-medium bg-navy-700 hover:bg-navy-600 transition">📝 Sample 2: ELA – Socratic Seminar</button>
+                    <button data-id="60" data-sample="3" class="sample-btn text-left px-3 py-2 rounded-lg text-xs font-medium bg-navy-700 hover:bg-navy-600 transition">📝 Sample 3: Science – Lab Inquiry</button>
+                    <button data-id="61" data-sample="custom" class="sample-btn text-left px-3 py-2 rounded-lg text-xs font-medium bg-navy-700 hover:bg-navy-600 transition">✏️ Paste Your Own</button>
                 </div>
 
                 <!-- ABOUT FTEM -->
-                <div data-id="61" class="border-t border-navy-700 pt-4">
-                    <button data-id="62" id="about-toggle" class="flex items-center justify-between w-full text-left text-xs font-semibold uppercase tracking-wider text-brand-300 mb-2" aria-expanded="false" aria-controls="about-content">
-                        <span data-id="63">About FTEM</span>
-                        <i data-id="64" data-lucide="chevron-down" class="w-4 h-4 transition-transform" id="about-chevron"></i>
+                <div data-id="62" class="border-t border-navy-700 pt-4">
+                    <button data-id="63" id="about-toggle" class="flex items-center justify-between w-full text-left text-xs font-semibold uppercase tracking-wider text-brand-300 mb-2" aria-expanded="false" aria-controls="about-content">
+                        <span data-id="64">About FTEM</span>
+                        <i data-id="65" data-lucide="chevron-down" class="w-4 h-4 transition-transform" id="about-chevron"></i>
                     </button>
-                    <div data-id="65" id="about-content" class="about-content text-xs text-brand-100/80 leading-relaxed">
-                        <p data-id="66" class="mb-2">FTEM is a four-domain instructional coaching framework:</p>
-                        <div data-id="67" class="space-y-1.5 mb-3">
-                            <div data-id="68"><span data-id="69" class="inline-block w-5 h-5 rounded text-center leading-5 text-[10px] font-bold bg-blue-500/30 text-blue-200 mr-1">F</span> <strong data-id="70">Foundation:</strong> Classroom culture, relationships, environment, equity</div>
-                            <div data-id="71"><span data-id="72" class="inline-block w-5 h-5 rounded text-center leading-5 text-[10px] font-bold bg-green-500/30 text-green-200 mr-1">T</span> <strong data-id="73">Teaching:</strong> Lesson design, instructional strategies, questioning, clarity</div>
-                            <div data-id="74"><span data-id="75" class="inline-block w-5 h-5 rounded text-center leading-5 text-[10px] font-bold bg-purple-500/30 text-purple-200 mr-1">E</span> <strong data-id="76">Engagement:</strong> Student participation, academic discourse, differentiation</div>
-                            <div data-id="77"><span data-id="78" class="inline-block w-5 h-5 rounded text-center leading-5 text-[10px] font-bold bg-orange-500/30 text-orange-200 mr-1">M</span> <strong data-id="79">Management:</strong> Routines, transitions, pacing, behavior systems</div>
+                    <div data-id="66" id="about-content" class="about-content text-xs text-brand-100/80 leading-relaxed">
+                        <p data-id="67" class="mb-1 font-semibold text-brand-200">Florida Teacher Evaluation Model</p>
+                        <p data-id="68" class="mb-2 italic text-[11px]">Based on the Marzano Focused Teacher Evaluation Model</p>
+                        <p data-id="69" class="mb-2">FTEM is Florida's implementation of the research-validated Marzano teacher evaluation framework. The Focused Model identifies 23 essential teacher behaviors across four areas of expertise:</p>
+                        <div data-id="70" class="space-y-1.5 mb-3">
+                            <div data-id="71"><span data-id="72" class="inline-block w-7 h-5 rounded text-center leading-5 text-[9px] font-bold bg-blue-500/30 text-blue-200 mr-1">SBP</span> <strong data-id="73">Standards-Based Planning:</strong> Lesson design aligned to rigorous standards, including learning goals with scales, standards alignment, and differentiated planning. (3 elements)</div>
+                            <div data-id="74"><span data-id="75" class="inline-block w-7 h-5 rounded text-center leading-5 text-[9px] font-bold bg-green-500/30 text-green-200 mr-1">SBI</span> <strong data-id="76">Standards-Based Instruction:</strong> Classroom implementation of research-based instructional strategies that drive student learning, including previewing, chunking, processing, elaborating, and cognitively complex tasks. (10 elements)</div>
+                            <div data-id="77"><span data-id="78" class="inline-block w-7 h-5 rounded text-center leading-5 text-[9px] font-bold bg-purple-500/30 text-purple-200 mr-1">CFL</span> <strong data-id="79">Conditions for Learning:</strong> The classroom environment that enables learning: engagement strategies, rules &amp; procedures, relationships, and high expectations for all students. (7 elements)</div>
+                            <div data-id="80"><span data-id="81" class="inline-block w-7 h-5 rounded text-center leading-5 text-[9px] font-bold bg-orange-500/30 text-orange-200 mr-1">PR</span> <strong data-id="82">Professional Responsibilities:</strong> Reflection on teaching practice, professional growth planning, collegiality, and district/school participation. (3 elements)</div>
                         </div>
-                        <p data-id="80"><strong data-id="81">Rubric scale:</strong> 1 = Emerging, 2 = Developing, 3 = Proficient, 4 = Distinguished</p>
+                        <p data-id="83" class="mb-1.5 font-semibold text-brand-200">Marzano 5-Point Growth Scale</p>
+                        <div data-id="84" class="space-y-0.5 mb-2 text-[11px]">
+                            <div data-id="85"><strong data-id="86" class="text-green-300">4 = Innovating</strong> — Teacher adapts strategy; 91–100% of students demonstrate the desired effect</div>
+                            <div data-id="87"><strong data-id="88" class="text-blue-300">3 = Applying</strong> — Strategy implemented correctly; majority (51–90%) demonstrate desired effect</div>
+                            <div data-id="89"><strong data-id="90" class="text-amber-300">2 = Developing</strong> — Strategy used but less than majority display the desired effect</div>
+                            <div data-id="91"><strong data-id="92" class="text-red-300">1 = Beginning</strong> — Strategy used incorrectly or with parts missing</div>
+                            <div data-id="93"><strong data-id="94" class="text-gray-400">0 = Not Using</strong> — Strategy was called for but not exhibited</div>
+                        </div>
+                        <p data-id="95" class="text-[11px] italic">Scores are anchored to student evidence of learning — not just teacher actions. An Applying (3) score requires observable evidence that the majority of students achieved the desired learning effect.</p>
                     </div>
                 </div>
             </div>
         </aside>
 
         <!-- CENTER PANEL -->
-        <main data-id="82" id="center-panel" class="flex-1 overflow-y-auto p-4 md:p-6 lg:p-8" role="main">
+        <main data-id="96" id="center-panel" class="flex-1 overflow-y-auto p-4 md:p-6 lg:p-8" role="main">
 
             <!-- STEP 1: SELECT / PASTE -->
-            <section data-id="83" id="step1-content" class="max-w-3xl mx-auto fade-in">
-                <h2 data-id="84" id="step1-title-x7k2" class="text-xl md:text-2xl font-bold text-txt-900 mb-1">Step 1: Select an Observation Note</h2>
-                <p data-id="85" class="text-sm text-txt-500 mb-5">Choose a built-in sample or paste your own classroom observation note.</p>
+            <section data-id="97" id="step1-content" class="max-w-3xl mx-auto fade-in">
+                <h2 data-id="98" id="step1-title-x7k2" class="text-xl md:text-2xl font-bold text-txt-900 mb-1">Step 1: Select an Observation Note</h2>
+                <p data-id="99" class="text-sm text-txt-500 mb-5">Choose a built-in sample or paste your own classroom observation note.</p>
 
-                <div data-id="86" class="flex flex-wrap gap-2 mb-5 md:hidden">
-                    <button data-id="87" data-sample="1" class="sample-btn-m px-3 py-2 rounded-lg text-xs font-medium bg-white border border-surface-300 hover:border-brand-400 hover:bg-brand-50 transition">📝 Math – Algebra</button>
-                    <button data-id="88" data-sample="2" class="sample-btn-m px-3 py-2 rounded-lg text-xs font-medium bg-white border border-surface-300 hover:border-brand-400 hover:bg-brand-50 transition">📝 ELA – Socratic</button>
-                    <button data-id="89" data-sample="3" class="sample-btn-m px-3 py-2 rounded-lg text-xs font-medium bg-white border border-surface-300 hover:border-brand-400 hover:bg-brand-50 transition">📝 Science – Lab</button>
-                    <button data-id="90" data-sample="custom" class="sample-btn-m px-3 py-2 rounded-lg text-xs font-medium bg-white border border-surface-300 hover:border-brand-400 hover:bg-brand-50 transition">✏️ Paste Your Own</button>
+                <div data-id="100" class="flex flex-wrap gap-2 mb-5 md:hidden">
+                    <button data-id="101" data-sample="1" class="sample-btn-m px-3 py-2 rounded-lg text-xs font-medium bg-white border border-surface-300 hover:border-brand-400 hover:bg-brand-50 transition">📝 Math – Algebra</button>
+                    <button data-id="102" data-sample="2" class="sample-btn-m px-3 py-2 rounded-lg text-xs font-medium bg-white border border-surface-300 hover:border-brand-400 hover:bg-brand-50 transition">📝 ELA – Socratic</button>
+                    <button data-id="103" data-sample="3" class="sample-btn-m px-3 py-2 rounded-lg text-xs font-medium bg-white border border-surface-300 hover:border-brand-400 hover:bg-brand-50 transition">📝 Science – Lab</button>
+                    <button data-id="104" data-sample="custom" class="sample-btn-m px-3 py-2 rounded-lg text-xs font-medium bg-white border border-surface-300 hover:border-brand-400 hover:bg-brand-50 transition">✏️ Paste Your Own</button>
                 </div>
 
-                <div data-id="91" id="note-container" class="bg-white rounded-2xl border border-surface-200 p-5 md:p-6 shadow-sm">
-                    <div data-id="92" class="flex items-center justify-between mb-3">
-                        <label data-id="93" id="note-label" class="text-sm font-semibold text-txt-700">Observation Note</label>
-                        <span data-id="94" id="word-count" class="text-xs text-txt-400 tabular-nums">0 words</span>
+                <div data-id="105" id="note-container" class="bg-white rounded-2xl border border-surface-200 p-5 md:p-6 shadow-sm">
+                    <div data-id="106" class="flex items-center justify-between mb-3">
+                        <label data-id="107" id="note-label" class="text-sm font-semibold text-txt-700">Observation Note</label>
+                        <span data-id="108" id="word-count" class="text-xs text-txt-400 tabular-nums">0 words</span>
                     </div>
-                    <div data-id="95" id="note-display" class="hidden bg-surface-100 rounded-xl p-4 text-sm text-txt-800 leading-relaxed max-h-72 overflow-y-auto border border-surface-200"></div>
-                    <textarea data-id="96" id="note-textarea" class="hidden w-full bg-surface-100 rounded-xl p-4 text-sm text-txt-800 leading-relaxed border border-surface-200 focus:border-brand-400 focus:ring-2 focus:ring-brand-200 transition resize-y min-h-[180px] max-h-72" placeholder="Paste your observation note here (this text stays in your browser only — nothing is sent anywhere)." maxlength="2000" aria-label="Paste your observation note"></textarea>
-                    <p data-id="97" id="char-counter" class="hidden text-xs text-txt-400 mt-2 text-right tabular-nums"></p>
-                    <div data-id="98" id="placeholder-msg" class="text-center py-10 text-txt-400">
-                        <i data-id="99" data-lucide="file-text" class="w-10 h-10 mx-auto mb-3 opacity-40"></i>
-                        <p data-id="100" class="text-sm">Select a sample from the sidebar or paste your own note to get started.</p>
+                    <div data-id="109" id="note-display" class="hidden bg-surface-100 rounded-xl p-4 text-sm text-txt-800 leading-relaxed max-h-72 overflow-y-auto border border-surface-200"></div>
+                    <textarea data-id="110" id="note-textarea" class="hidden w-full bg-surface-100 rounded-xl p-4 text-sm text-txt-800 leading-relaxed border border-surface-200 focus:border-brand-400 focus:ring-2 focus:ring-brand-200 transition resize-y min-h-[180px] max-h-72" placeholder="Paste your observation note here (this text stays in your browser only — nothing is sent anywhere)." maxlength="2000" aria-label="Paste your observation note"></textarea>
+                    <p data-id="111" id="char-counter" class="hidden text-xs text-txt-400 mt-2 text-right tabular-nums"></p>
+                    <div data-id="112" id="placeholder-msg" class="text-center py-10 text-txt-400">
+                        <i data-id="113" data-lucide="file-text" class="w-10 h-10 mx-auto mb-3 opacity-40"></i>
+                        <p data-id="114" class="text-sm">Select a sample from the sidebar or paste your own note to get started.</p>
                     </div>
                 </div>
 
-                <div data-id="101" class="mt-5 flex justify-center">
-                    <button data-id="102" id="analyze-btn" class="hidden items-center gap-2 px-6 py-3 bg-brand-500 hover:bg-brand-600 text-white font-semibold rounded-xl transition text-sm shadow-md hover:shadow-lg min-h-[44px]" aria-label="Analyze with FTEM Coach">
-                        <i data-id="103" data-lucide="sparkles" class="w-5 h-5"></i>
-                        <span data-id="104">Analyze with FTEM Coach</span>
+                <div data-id="115" class="mt-5 flex justify-center">
+                    <button data-id="116" id="analyze-btn" class="hidden items-center gap-2 px-6 py-3 bg-brand-500 hover:bg-brand-600 text-white font-semibold rounded-xl transition text-sm shadow-md hover:shadow-lg min-h-[44px]" aria-label="Analyze with FTEM Coach">
+                        <i data-id="117" data-lucide="sparkles" class="w-5 h-5"></i>
+                        <span data-id="118">Analyze with FTEM Coach</span>
                     </button>
                 </div>
             </section>
 
             <!-- STEP 2: ANALYZING -->
-            <section data-id="105" id="step2-content" class="max-w-2xl mx-auto hidden">
-                <div data-id="106" class="bg-white rounded-2xl border border-surface-200 p-6 md:p-8 shadow-sm text-center">
-                    <div data-id="107" class="w-16 h-16 rounded-2xl bg-brand-50 flex items-center justify-center mx-auto mb-5">
-                        <i data-id="108" data-lucide="brain" class="w-8 h-8 text-brand-500 pulse-dot"></i>
+            <section data-id="119" id="step2-content" class="max-w-2xl mx-auto hidden">
+                <div data-id="120" class="bg-white rounded-2xl border border-surface-200 p-6 md:p-8 shadow-sm text-center">
+                    <div data-id="121" class="w-16 h-16 rounded-2xl bg-brand-50 flex items-center justify-center mx-auto mb-5">
+                        <i data-id="122" data-lucide="brain" class="w-8 h-8 text-brand-500 pulse-dot"></i>
                     </div>
-                    <h2 data-id="109" class="text-xl font-bold text-txt-900 mb-1">Analyzing Observation</h2>
-                    <p data-id="110" class="text-sm text-txt-500 mb-6">FTEM Coach is processing your observation note...</p>
-                    <div data-id="111" id="analysis-steps" class="text-left max-w-sm mx-auto space-y-3">
-                        <div data-id="112" class="analysis-step flex items-center gap-3 text-sm" data-idx="0">
-                            <span data-id="113" class="step-icon w-6 h-6 rounded-full bg-surface-200 flex items-center justify-center flex-shrink-0"><i data-id="114" data-lucide="loader-2" class="w-3.5 h-3.5 text-txt-400 animate-spin"></i></span>
-                            <span data-id="115">Parsing observation note...</span>
+                    <h2 data-id="123" class="text-xl font-bold text-txt-900 mb-1">Analyzing Observation</h2>
+                    <p data-id="124" class="text-sm text-txt-500 mb-6">FTEM Coach is processing your observation note...</p>
+                    <div data-id="125" id="analysis-steps" class="text-left max-w-sm mx-auto space-y-3">
+                        <div data-id="126" class="analysis-step flex items-center gap-3 text-sm" data-idx="0">
+                            <span data-id="127" class="step-icon w-6 h-6 rounded-full bg-surface-200 flex items-center justify-center flex-shrink-0"><i data-id="128" data-lucide="loader-2" class="w-3.5 h-3.5 text-txt-400 animate-spin"></i></span>
+                            <span data-id="129">Parsing observation note...</span>
                         </div>
-                        <div data-id="116" class="analysis-step flex items-center gap-3 text-sm" data-idx="1">
-                            <span data-id="117" class="step-icon w-6 h-6 rounded-full bg-surface-200 flex items-center justify-center flex-shrink-0"><i data-id="118" data-lucide="loader-2" class="w-3.5 h-3.5 text-txt-400 animate-spin"></i></span>
-                            <span data-id="119">Matching FTEM elements...</span>
+                        <div data-id="130" class="analysis-step flex items-center gap-3 text-sm" data-idx="1">
+                            <span data-id="131" class="step-icon w-6 h-6 rounded-full bg-surface-200 flex items-center justify-center flex-shrink-0"><i data-id="132" data-lucide="loader-2" class="w-3.5 h-3.5 text-txt-400 animate-spin"></i></span>
+                            <span data-id="133">Matching Marzano FTEM elements...</span>
                         </div>
-                        <div data-id="120" class="analysis-step flex items-center gap-3 text-sm" data-idx="2">
-                            <span data-id="121" class="step-icon w-6 h-6 rounded-full bg-surface-200 flex items-center justify-center flex-shrink-0"><i data-id="122" data-lucide="loader-2" class="w-3.5 h-3.5 text-txt-400 animate-spin"></i></span>
-                            <span data-id="123">Generating rubric scores...</span>
+                        <div data-id="134" class="analysis-step flex items-center gap-3 text-sm" data-idx="2">
+                            <span data-id="135" class="step-icon w-6 h-6 rounded-full bg-surface-200 flex items-center justify-center flex-shrink-0"><i data-id="136" data-lucide="loader-2" class="w-3.5 h-3.5 text-txt-400 animate-spin"></i></span>
+                            <span data-id="137">Scoring against the 5-point growth scale...</span>
                         </div>
-                        <div data-id="124" class="analysis-step flex items-center gap-3 text-sm" data-idx="3">
-                            <span data-id="125" class="step-icon w-6 h-6 rounded-full bg-surface-200 flex items-center justify-center flex-shrink-0"><i data-id="126" data-lucide="loader-2" class="w-3.5 h-3.5 text-txt-400 animate-spin"></i></span>
-                            <span data-id="127">Identifying evidence snippets...</span>
+                        <div data-id="138" class="analysis-step flex items-center gap-3 text-sm" data-idx="3">
+                            <span data-id="139" class="step-icon w-6 h-6 rounded-full bg-surface-200 flex items-center justify-center flex-shrink-0"><i data-id="140" data-lucide="loader-2" class="w-3.5 h-3.5 text-txt-400 animate-spin"></i></span>
+                            <span data-id="141">Identifying student evidence indicators...</span>
                         </div>
-                        <div data-id="128" class="analysis-step flex items-center gap-3 text-sm" data-idx="4">
-                            <span data-id="129" class="step-icon w-6 h-6 rounded-full bg-surface-200 flex items-center justify-center flex-shrink-0"><i data-id="130" data-lucide="loader-2" class="w-3.5 h-3.5 text-txt-400 animate-spin"></i></span>
-                            <span data-id="131">Drafting coaching recommendations...</span>
+                        <div data-id="142" class="analysis-step flex items-center gap-3 text-sm" data-idx="4">
+                            <span data-id="143" class="step-icon w-6 h-6 rounded-full bg-surface-200 flex items-center justify-center flex-shrink-0"><i data-id="144" data-lucide="loader-2" class="w-3.5 h-3.5 text-txt-400 animate-spin"></i></span>
+                            <span data-id="145">Drafting standards-based coaching recommendations...</span>
                         </div>
                     </div>
-                    <div data-id="132" class="mt-6 inline-flex items-center gap-2 px-4 py-2 bg-amber-50 border border-amber-200 rounded-full text-xs font-medium text-amber-700">
-                        <i data-id="133" data-lucide="sparkles" class="w-3.5 h-3.5"></i>
-                        Powered by Microsoft Copilot (Simulated)
+                    <div data-id="146" class="mt-6 inline-flex items-center gap-2 px-4 py-2 bg-amber-50 border border-amber-200 rounded-full text-xs font-medium text-amber-700">
+                        <i data-id="147" data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+                        Marzano FTEM Analysis (Simulated Demo)
                     </div>
                 </div>
             </section>
 
             <!-- STEP 3: REVIEW -->
-            <section data-id="134" id="step3-content" class="max-w-3xl mx-auto hidden">
-                <div data-id="135" class="flex items-center justify-between mb-5">
-                    <div data-id="136">
-                        <h2 data-id="137" class="text-xl md:text-2xl font-bold text-txt-900">FTEM Coaching Pack</h2>
-                        <p data-id="138" id="sample-name-display" class="text-sm text-txt-500"></p>
+            <section data-id="148" id="step3-content" class="max-w-3xl mx-auto hidden">
+                <div data-id="149" class="flex items-center justify-between mb-5">
+                    <div data-id="150">
+                        <h2 data-id="151" class="text-xl md:text-2xl font-bold text-txt-900">FTEM Coaching Pack</h2>
+                        <p data-id="152" id="sample-name-display" class="text-sm text-txt-500"></p>
                     </div>
-                    <span data-id="139" class="inline-flex items-center gap-1.5 px-3 py-1.5 bg-amber-50 border border-amber-200 rounded-full text-xs font-medium text-amber-700">
-                        <i data-id="140" data-lucide="sparkles" class="w-3 h-3"></i> AI-Generated (Demo)
+                    <span data-id="153" class="inline-flex items-center gap-1.5 px-3 py-1.5 bg-amber-50 border border-amber-200 rounded-full text-xs font-medium text-amber-700">
+                        <i data-id="154" data-lucide="sparkles" class="w-3 h-3"></i> AI-Generated (Demo)
                     </span>
                 </div>
 
                 <!-- 3a: FTEM CARDS -->
-                <div data-id="141" class="mb-6">
-                    <h3 data-id="142" class="text-sm font-semibold uppercase tracking-wider text-txt-500 mb-3 flex items-center gap-2">
-                        <i data-id="143" data-lucide="layout-grid" class="w-4 h-4"></i> Matched FTEM Elements
+                <div data-id="155" class="mb-6">
+                    <h3 data-id="156" class="text-sm font-semibold uppercase tracking-wider text-txt-500 mb-3 flex items-center gap-2">
+                        <i data-id="157" data-lucide="layout-grid" class="w-4 h-4"></i> Matched Marzano FTEM Domains
                     </h3>
-                    <div data-id="144" id="ftem-cards" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+                    <div data-id="158" id="ftem-cards" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
                 </div>
 
                 <!-- 3b: COACHING TIPS -->
-                <div data-id="145" class="mb-6">
-                    <div data-id="146" class="flex items-center justify-between mb-3">
-                        <h3 data-id="147" class="text-sm font-semibold uppercase tracking-wider text-txt-500 flex items-center gap-2">
-                            <i data-id="148" data-lucide="lightbulb" class="w-4 h-4"></i> Coaching Tips
+                <div data-id="159" class="mb-6">
+                    <div data-id="160" class="flex items-center justify-between mb-3">
+                        <h3 data-id="161" class="text-sm font-semibold uppercase tracking-wider text-txt-500 flex items-center gap-2">
+                            <i data-id="162" data-lucide="lightbulb" class="w-4 h-4"></i> Coaching Tips
                         </h3>
-                        <div data-id="149" class="flex gap-2">
-                            <button data-id="150" id="reset-tips-btn" class="text-xs text-brand-500 hover:text-brand-700 font-medium transition flex items-center gap-1" aria-label="Reset tips to original">
-                                <i data-id="151" data-lucide="rotate-ccw" class="w-3 h-3"></i> Reset
+                        <div data-id="163" class="flex gap-2">
+                            <button data-id="164" id="reset-tips-btn" class="text-xs text-brand-500 hover:text-brand-700 font-medium transition flex items-center gap-1" aria-label="Reset tips to original">
+                                <i data-id="165" data-lucide="rotate-ccw" class="w-3 h-3"></i> Reset
                             </button>
-                            <button data-id="152" id="add-tip-btn" class="text-xs text-brand-500 hover:text-brand-700 font-medium transition flex items-center gap-1" aria-label="Add coaching tip">
-                                <i data-id="153" data-lucide="plus" class="w-3 h-3"></i> Add Tip
+                            <button data-id="166" id="add-tip-btn" class="text-xs text-brand-500 hover:text-brand-700 font-medium transition flex items-center gap-1" aria-label="Add coaching tip">
+                                <i data-id="167" data-lucide="plus" class="w-3 h-3"></i> Add Tip
                             </button>
                         </div>
                     </div>
-                    <div data-id="154" id="tips-container" class="space-y-3"></div>
+                    <div data-id="168" id="tips-container" class="space-y-3"></div>
                 </div>
 
                 <!-- 3c: CONVERSATION STARTERS -->
-                <div data-id="155" class="mb-6">
-                    <div data-id="156" class="flex items-center justify-between mb-3">
-                        <h3 data-id="157" class="text-sm font-semibold uppercase tracking-wider text-txt-500 flex items-center gap-2">
-                            <i data-id="158" data-lucide="message-circle" class="w-4 h-4"></i> Conversation Starters
+                <div data-id="169" class="mb-6">
+                    <div data-id="170" class="flex items-center justify-between mb-3">
+                        <h3 data-id="171" class="text-sm font-semibold uppercase tracking-wider text-txt-500 flex items-center gap-2">
+                            <i data-id="172" data-lucide="message-circle" class="w-4 h-4"></i> Conversation Starters
                         </h3>
-                        <button data-id="159" id="reset-starters-btn" class="text-xs text-brand-500 hover:text-brand-700 font-medium transition flex items-center gap-1" aria-label="Reset conversation starters">
-                            <i data-id="160" data-lucide="rotate-ccw" class="w-3 h-3"></i> Reset
+                        <button data-id="173" id="reset-starters-btn" class="text-xs text-brand-500 hover:text-brand-700 font-medium transition flex items-center gap-1" aria-label="Reset conversation starters">
+                            <i data-id="174" data-lucide="rotate-ccw" class="w-3 h-3"></i> Reset
                         </button>
                     </div>
-                    <div data-id="161" id="starters-container" class="space-y-3"></div>
+                    <div data-id="175" id="starters-container" class="space-y-3"></div>
                 </div>
 
                 <!-- 3d: EVIDENCE PROMPTS -->
-                <div data-id="162" class="mb-6">
-                    <div data-id="163" class="flex items-center justify-between mb-3">
-                        <h3 data-id="164" class="text-sm font-semibold uppercase tracking-wider text-txt-500 flex items-center gap-2">
-                            <i data-id="165" data-lucide="search" class="w-4 h-4"></i> Evidence Prompts for Next Visit
+                <div data-id="176" class="mb-6">
+                    <div data-id="177" class="flex items-center justify-between mb-3">
+                        <h3 data-id="178" class="text-sm font-semibold uppercase tracking-wider text-txt-500 flex items-center gap-2">
+                            <i data-id="179" data-lucide="search" class="w-4 h-4"></i> Evidence Prompts for Next Visit
                         </h3>
-                        <button data-id="166" id="reset-evidence-btn" class="text-xs text-brand-500 hover:text-brand-700 font-medium transition flex items-center gap-1" aria-label="Reset evidence prompts">
-                            <i data-id="167" data-lucide="rotate-ccw" class="w-3 h-3"></i> Reset
+                        <button data-id="180" id="reset-evidence-btn" class="text-xs text-brand-500 hover:text-brand-700 font-medium transition flex items-center gap-1" aria-label="Reset evidence prompts">
+                            <i data-id="181" data-lucide="rotate-ccw" class="w-3 h-3"></i> Reset
                         </button>
                     </div>
-                    <div data-id="168" id="evidence-container" class="space-y-3"></div>
+                    <div data-id="182" id="evidence-container" class="space-y-3"></div>
                 </div>
             </section>
 
@@ -359,53 +370,70 @@
         </main>
 
         <!-- RIGHT SIDEBAR -->
-        <aside data-id="169" id="right-sidebar" class="hidden lg:flex flex-col w-[240px] min-w-[240px] bg-white border-l border-surface-200 overflow-y-auto scrollbar-thin no-print">
-            <div data-id="170" class="p-4">
+        <aside data-id="183" id="right-sidebar" class="hidden lg:flex flex-col w-[280px] min-w-[280px] bg-white border-l border-surface-200 overflow-y-auto scrollbar-thin no-print">
+            <div data-id="184" class="p-4">
                 <!-- COPILOT INSIGHTS -->
-                <div data-id="171" class="mb-5">
-                    <h2 data-id="172" class="text-xs font-semibold uppercase tracking-wider text-txt-500 mb-3 flex items-center gap-1.5">
-                        <i data-id="173" data-lucide="sparkles" class="w-3.5 h-3.5 text-amber-500"></i> Copilot Insights
+                <div data-id="185" class="mb-5">
+                    <h2 data-id="186" class="text-xs font-semibold uppercase tracking-wider text-txt-500 mb-3 flex items-center gap-1.5">
+                        <i data-id="187" data-lucide="sparkles" class="w-3.5 h-3.5 text-amber-500"></i> Copilot Insights
                     </h2>
-                    <div data-id="174" id="insight-card" class="bg-brand-50 border border-brand-100 rounded-xl p-4 text-sm text-brand-700 leading-relaxed">
-                        💡 <strong data-id="175">Tip:</strong> Choose a built-in sample or paste your own note. The more specific the observation, the richer the feedback.
+                    <div data-id="188" id="insight-card" class="bg-brand-50 border border-brand-100 rounded-xl p-4 text-sm text-brand-700 leading-relaxed">
+                        💡 <strong data-id="189">Tip:</strong> Choose a sample or paste your own observation note. The tool matches observable teacher behaviors and student evidence to the 23 Marzano FTEM elements.
                     </div>
                 </div>
 
                 <!-- FTEM QUICK REFERENCE -->
-                <div data-id="176">
-                    <h2 data-id="177" class="text-xs font-semibold uppercase tracking-wider text-txt-500 mb-3">FTEM Quick Reference</h2>
-                    <div data-id="178" class="bg-surface-100 rounded-xl border border-surface-200 overflow-hidden">
-                        <table data-id="179" class="w-full text-xs">
-                            <thead data-id="180">
-                                <tr data-id="181" class="bg-surface-200">
-                                    <th data-id="182" class="text-left px-3 py-2 font-semibold text-txt-700">Domain</th>
-                                    <th data-id="183" class="text-left px-3 py-2 font-semibold text-txt-700">Focus</th>
-                                    <th data-id="184" class="text-center px-2 py-2 font-semibold text-txt-700">Scale</th>
+                <div data-id="190">
+                    <h2 data-id="191" class="text-xs font-semibold uppercase tracking-wider text-txt-500 mb-3">FTEM Quick Reference</h2>
+                    <p data-id="192" class="text-[10px] text-txt-400 mb-2 italic">Florida Teacher Evaluation Model — Marzano Focused Framework</p>
+                    <div data-id="193" class="bg-surface-100 rounded-xl border border-surface-200 overflow-hidden">
+                        <table data-id="194" class="w-full text-xs">
+                            <thead data-id="195">
+                                <tr data-id="196" class="bg-surface-200">
+                                    <th data-id="197" class="text-left px-2 py-2 font-semibold text-txt-700">Domain</th>
+                                    <th data-id="198" class="text-left px-2 py-2 font-semibold text-txt-700">Focus</th>
+                                    <th data-id="199" class="text-center px-1 py-2 font-semibold text-txt-700">Elem.</th>
+                                    <th data-id="200" class="text-center px-1 py-2 font-semibold text-txt-700">Scale</th>
                                 </tr>
                             </thead>
-                            <tbody data-id="185">
-                                <tr data-id="186" class="border-t border-surface-200">
-                                    <td data-id="187" class="px-3 py-2"><span data-id="188" class="inline-block w-5 h-5 rounded text-center leading-5 text-[10px] font-bold bg-blue-100 text-blue-600">F</span></td>
-                                    <td data-id="189" class="px-3 py-2 text-txt-700">Culture &amp; Equity</td>
-                                    <td data-id="190" class="text-center px-2 py-2 text-txt-500 tabular-nums">1–4</td>
+                            <tbody data-id="201">
+                                <tr data-id="202" class="border-t border-surface-200">
+                                    <td data-id="203" class="px-2 py-2"><span data-id="204" class="inline-block w-7 h-5 rounded text-center leading-5 text-[9px] font-bold bg-blue-100 text-blue-600">SBP</span></td>
+                                    <td data-id="205" class="px-2 py-2 text-txt-700 text-[11px]">Learning goals, standards alignment, differentiated planning</td>
+                                    <td data-id="206" class="text-center px-1 py-2 text-txt-500 tabular-nums">3</td>
+                                    <td data-id="207" class="text-center px-1 py-2 text-txt-500 tabular-nums">0–4</td>
                                 </tr>
-                                <tr data-id="191" class="border-t border-surface-200">
-                                    <td data-id="192" class="px-3 py-2"><span data-id="193" class="inline-block w-5 h-5 rounded text-center leading-5 text-[10px] font-bold bg-green-100 text-green-600">T</span></td>
-                                    <td data-id="194" class="px-3 py-2 text-txt-700">Instruction</td>
-                                    <td data-id="195" class="text-center px-2 py-2 text-txt-500 tabular-nums">1–4</td>
+                                <tr data-id="208" class="border-t border-surface-200">
+                                    <td data-id="209" class="px-2 py-2"><span data-id="210" class="inline-block w-7 h-5 rounded text-center leading-5 text-[9px] font-bold bg-green-100 text-green-600">SBI</span></td>
+                                    <td data-id="211" class="px-2 py-2 text-txt-700 text-[11px]">Previewing, chunking, processing, elaborating, cognitively complex tasks</td>
+                                    <td data-id="212" class="text-center px-1 py-2 text-txt-500 tabular-nums">10</td>
+                                    <td data-id="213" class="text-center px-1 py-2 text-txt-500 tabular-nums">0–4</td>
                                 </tr>
-                                <tr data-id="196" class="border-t border-surface-200">
-                                    <td data-id="197" class="px-3 py-2"><span data-id="198" class="inline-block w-5 h-5 rounded text-center leading-5 text-[10px] font-bold bg-purple-100 text-purple-600">E</span></td>
-                                    <td data-id="199" class="px-3 py-2 text-txt-700">Participation</td>
-                                    <td data-id="200" class="text-center px-2 py-2 text-txt-500 tabular-nums">1–4</td>
+                                <tr data-id="214" class="border-t border-surface-200">
+                                    <td data-id="215" class="px-2 py-2"><span data-id="216" class="inline-block w-7 h-5 rounded text-center leading-5 text-[9px] font-bold bg-purple-100 text-purple-600">CFL</span></td>
+                                    <td data-id="217" class="px-2 py-2 text-txt-700 text-[11px]">Engagement, rules/procedures, relationships, high expectations</td>
+                                    <td data-id="218" class="text-center px-1 py-2 text-txt-500 tabular-nums">7</td>
+                                    <td data-id="219" class="text-center px-1 py-2 text-txt-500 tabular-nums">0–4</td>
                                 </tr>
-                                <tr data-id="201" class="border-t border-surface-200">
-                                    <td data-id="202" class="px-3 py-2"><span data-id="203" class="inline-block w-5 h-5 rounded text-center leading-5 text-[10px] font-bold bg-orange-100 text-orange-600">M</span></td>
-                                    <td data-id="204" class="px-3 py-2 text-txt-700">Classroom Systems</td>
-                                    <td data-id="205" class="text-center px-2 py-2 text-txt-500 tabular-nums">1–4</td>
+                                <tr data-id="220" class="border-t border-surface-200">
+                                    <td data-id="221" class="px-2 py-2"><span data-id="222" class="inline-block w-7 h-5 rounded text-center leading-5 text-[9px] font-bold bg-orange-100 text-orange-600">PR</span></td>
+                                    <td data-id="223" class="px-2 py-2 text-txt-700 text-[11px]">Reflection, growth planning, collegiality</td>
+                                    <td data-id="224" class="text-center px-1 py-2 text-txt-500 tabular-nums">3</td>
+                                    <td data-id="225" class="text-center px-1 py-2 text-txt-500 tabular-nums">0–4</td>
                                 </tr>
                             </tbody>
                         </table>
+                    </div>
+                    <p data-id="226" class="text-[10px] text-txt-400 mt-2 text-center">Total: 23 elements scored across 4 domains</p>
+                    <div data-id="227" class="mt-3 bg-surface-100 rounded-xl border border-surface-200 p-3">
+                        <p data-id="228" class="text-[10px] font-semibold text-txt-600 mb-1.5">Marzano 5-Point Growth Scale</p>
+                        <div data-id="229" class="text-[10px] text-txt-500 space-y-0.5">
+                            <div data-id="230"><span data-id="231" class="font-semibold text-green-600">4</span> Innovating</div>
+                            <div data-id="232"><span data-id="233" class="font-semibold text-blue-600">3</span> Applying</div>
+                            <div data-id="234"><span data-id="235" class="font-semibold text-amber-600">2</span> Developing</div>
+                            <div data-id="236"><span data-id="237" class="font-semibold text-red-600">1</span> Beginning</div>
+                            <div data-id="238"><span data-id="239" class="font-semibold text-gray-500">0</span> Not Using</div>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -413,36 +441,36 @@
     </div>
 
     <!-- STICKY EXPORT BAR -->
-    <div data-id="206" id="sticky-export" class="sticky-bar fixed bottom-0 left-0 right-0 bg-navy-900 text-white px-4 md:px-6 py-3 flex flex-wrap items-center justify-center gap-2 md:gap-3 z-40 border-t border-navy-700 no-print shadow-lg">
-        <button data-id="207" id="copy-btn" class="flex items-center gap-1.5 px-4 py-2 bg-brand-500 hover:bg-brand-600 text-white rounded-lg text-xs font-medium transition min-h-[44px]" aria-label="Copy as formatted text">
-            <i data-id="208" data-lucide="clipboard-copy" class="w-4 h-4"></i> Copy as Text
+    <div data-id="240" id="sticky-export" class="sticky-bar fixed bottom-0 left-0 right-0 bg-navy-900 text-white px-4 md:px-6 py-3 flex flex-wrap items-center justify-center gap-2 md:gap-3 z-40 border-t border-navy-700 no-print shadow-lg">
+        <button data-id="241" id="copy-btn" class="flex items-center gap-1.5 px-4 py-2 bg-brand-500 hover:bg-brand-600 text-white rounded-lg text-xs font-medium transition min-h-[44px]" aria-label="Copy as formatted text">
+            <i data-id="242" data-lucide="clipboard-copy" class="w-4 h-4"></i> Copy as Text
         </button>
-        <button data-id="209" id="json-btn" class="flex items-center gap-1.5 px-4 py-2 bg-navy-700 hover:bg-navy-600 text-white rounded-lg text-xs font-medium transition min-h-[44px]" aria-label="Export as JSON">
-            <i data-id="210" data-lucide="download" class="w-4 h-4"></i> Export JSON
+        <button data-id="243" id="json-btn" class="flex items-center gap-1.5 px-4 py-2 bg-navy-700 hover:bg-navy-600 text-white rounded-lg text-xs font-medium transition min-h-[44px]" aria-label="Export as JSON">
+            <i data-id="244" data-lucide="download" class="w-4 h-4"></i> Export JSON
         </button>
-        <button data-id="211" id="print-btn" class="flex items-center gap-1.5 px-4 py-2 bg-navy-700 hover:bg-navy-600 text-white rounded-lg text-xs font-medium transition min-h-[44px]" aria-label="Print or save as PDF">
-            <i data-id="212" data-lucide="printer" class="w-4 h-4"></i> Print / PDF
+        <button data-id="245" id="print-btn" class="flex items-center gap-1.5 px-4 py-2 bg-navy-700 hover:bg-navy-600 text-white rounded-lg text-xs font-medium transition min-h-[44px]" aria-label="Print or save as PDF">
+            <i data-id="246" data-lucide="printer" class="w-4 h-4"></i> Print / PDF
         </button>
-        <button data-id="213" id="reset-btn" class="flex items-center gap-1.5 px-4 py-2 bg-red-600/80 hover:bg-red-600 text-white rounded-lg text-xs font-medium transition min-h-[44px]" aria-label="Start over">
-            <i data-id="214" data-lucide="rotate-ccw" class="w-4 h-4"></i> Start Over
+        <button data-id="247" id="reset-btn" class="flex items-center gap-1.5 px-4 py-2 bg-red-600/80 hover:bg-red-600 text-white rounded-lg text-xs font-medium transition min-h-[44px]" aria-label="Start over">
+            <i data-id="248" data-lucide="rotate-ccw" class="w-4 h-4"></i> Start Over
         </button>
     </div>
 
     <!-- FOOTER -->
-    <footer data-id="215" id="app-footer" class="bg-white border-t border-surface-200 py-6 px-4 md:px-8 text-center">
-        <p data-id="216" class="text-xs text-txt-400 leading-relaxed max-w-3xl mx-auto mb-3">
+    <footer data-id="249" id="app-footer" class="bg-white border-t border-surface-200 py-6 px-4 md:px-8 text-center">
+        <p data-id="250" class="text-xs text-txt-400 leading-relaxed max-w-3xl mx-auto mb-3">
             This demo page contains no real student or teacher data. All observation notes and feedback are fictional examples for demonstration purposes only. No information entered here is transmitted, stored, or processed outside your browser.
         </p>
-        <p data-id="217" class="text-[11px] text-txt-300 leading-relaxed max-w-2xl mx-auto">
-            FTEM Coach Demo | Built for Conference 2026 | Powered by Microsoft Copilot (Simulated) | © 2026 — For demonstration purposes only. No real data. No AI calls in demo mode.
+        <p data-id="251" class="text-[11px] text-txt-300 leading-relaxed max-w-2xl mx-auto">
+            FTEM Coach Demo | Florida Teacher Evaluation Model (Marzano Framework) | Built for Conference 2026 | Copilot-Simulated Demo — For demonstration and professional learning purposes only. No real data. No AI calls in demo mode.
         </p>
-        <p data-id="218" class="text-xs text-txt-400 mt-2">Made by Copilot</p>
+        <p data-id="252" class="text-xs text-txt-400 mt-2">Made by Copilot</p>
     </footer>
 
     <!-- TOAST -->
-    <div data-id="219" id="toast" class="fixed bottom-20 left-1/2 -translate-x-1/2 bg-navy-900 text-white px-5 py-3 rounded-xl text-sm font-medium shadow-lg z-50 transition-all duration-300 opacity-0 pointer-events-none flex items-center gap-2">
-        <i data-id="220" data-lucide="check-circle" class="w-4 h-4 text-green-400"></i>
-        <span data-id="221" id="toast-msg">Copied!</span>
+    <div data-id="253" id="toast" class="fixed bottom-20 left-1/2 -translate-x-1/2 bg-navy-900 text-white px-5 py-3 rounded-xl text-sm font-medium shadow-lg z-50 transition-all duration-300 opacity-0 pointer-events-none flex items-center gap-2">
+        <i data-id="254" data-lucide="check-circle" class="w-4 h-4 text-green-400"></i>
+        <span data-id="255" id="toast-msg">Copied!</span>
     </div>
 
     <script>
@@ -457,23 +485,23 @@
             slug: "Math-Algebra",
             text: "Ms. Rodriguez began the lesson by posting the learning target on the board: 'Students will solve two-step equations using inverse operations.' She opened with a warm-up where students solved three equations on mini-whiteboards and held them up simultaneously. She scanned the room, called out two students to explain their thinking, and quickly corrected a common misconception about order of operations. During the main lesson, she modeled two problems using think-aloud, then released students to practice in pairs. She circulated continuously, asking probing questions ('Why did you subtract first?' 'What would happen if you divided both sides?'). One student struggled and received a brief one-on-one explanation. Near the end, she used an exit ticket—three equations—and sorted student responses into two piles as they left. The room was orderly; transitions between activities were smooth and took under 60 seconds. Students stayed on task throughout.",
             ftem: [
-                { domain: "F", label: "Foundation", score: 3, level: "Proficient", color: "blue", justification: "Clear learning target posted; warm-up activated prior knowledge equitably.", evidence: ["posting the learning target on the board", "students solved three equations on mini-whiteboards and held them up simultaneously"] },
-                { domain: "T", label: "Teaching", score: 4, level: "Distinguished", color: "green", justification: "Think-aloud modeling with strategic release; probing questions deepened conceptual understanding.", evidence: ["she modeled two problems using think-aloud", "Why did you subtract first? What would happen if you divided both sides?"] },
-                { domain: "E", label: "Engagement", score: 3, level: "Proficient", color: "purple", justification: "Most students actively participated; simultaneous whiteboards ensured high engagement rate.", evidence: ["held them up simultaneously", "circulated continuously, asking probing questions"] },
-                { domain: "M", label: "Management", score: 4, level: "Distinguished", color: "orange", justification: "Seamless transitions; all students on task throughout; exit ticket used formatively.", evidence: ["transitions between activities were smooth and took under 60 seconds", "sorted student responses into two piles as they left"] }
+                { domain: "SBP", label: "Standards-Based Planning", score: 3, level: "Applying", color: "blue", justification: "Learning target clearly posted and referenced; warm-up directly aligned to the standard with a formative check embedded.", evidence: ["posting the learning target on the board: 'Students will solve two-step equations using inverse operations'", "sorted student responses into two piles as they left (formative assessment used to plan next steps)"] },
+                { domain: "SBI", label: "Standards-Based Instruction", score: 4, level: "Innovating", color: "green", justification: "Think-aloud modeling with strategic release to pairs; probing questions required elaborative inference; evidence suggests 91%+ of students engaged with the correct procedure.", evidence: ["she modeled two problems using think-aloud, then released students to practice in pairs", "'Why did you subtract first?' 'What would happen if you divided both sides?'"] },
+                { domain: "CFL", label: "Conditions for Learning", score: 3, level: "Applying", color: "purple", justification: "Simultaneous whiteboard response ensured high participation rate; circulated continuously; one-on-one support provided without disrupting the class.", evidence: ["students solved three equations on mini-whiteboards and held them up simultaneously", "transitions between activities were smooth and took under 60 seconds"] },
+                { domain: "PR", label: "Professional Responsibilities", score: 3, level: "Applying", color: "orange", justification: "Exit ticket sorted formatively and used to differentiate; addressed a common misconception in real time, demonstrating reflection-in-action.", evidence: ["quickly corrected a common misconception about order of operations", "sorted student responses into two piles as they left"] }
             ],
             tips: [
-                "Consider adding a brief mid-lesson check-in (e.g., 'fist-to-five') to gauge whole-class understanding before pair work—this could surface confusion earlier and inform your small-group decisions.",
-                "The one-on-one support you provided was valuable. For scale, try a brief anchor activity so other students stay engaged while you confer with students who need extra support.",
-                "Your exit ticket is a strong formative move. Try coding the piles with a third category (e.g., 'almost there') to sharpen next-day instructional grouping."
+                "Your exit ticket is a strong formative move aligned to Marzano Element 2 (Tracking Student Progress). Try adding a third sort category \u2014 'almost there' \u2014 to sharpen next-day instructional grouping and make differentiation more precise.",
+                "The one-on-one support was valuable. For scale, consider a brief anchor activity so other students practice independently while you confer \u2014 this supports Applying-level monitoring for all students simultaneously.",
+                "Your probing questions ('Why did you subtract first?') exemplify Standards-Based Instruction Element 11 (Elaborating on New Information). Document your 3\u20135 go-to elaboration prompts so this becomes consistent across all student groups, not just those who volunteer answers."
             ],
             starters: [
-                "Walk me through your decision to use mini-whiteboards for the warm-up—what were you hoping to see, and did it match what you observed?",
-                "You sorted exit tickets as students left—what did you notice, and how does that inform what you'll do in tomorrow's lesson?"
+                "Walk me through your decision to use mini-whiteboards for the warm-up \u2014 what student evidence were you looking for, and did it match what you observed?",
+                "You sorted exit tickets as students left. What patterns did you notice, and how does that data inform your Standards-Based Planning for tomorrow's lesson?"
             ],
             evidence: [
-                "Next visit: Watch for how Ms. Rodriguez uses exit ticket data to differentiate the following day's warm-up or grouping.",
-                "Evidence to look for: Are probing questions distributed equitably across student demographics?"
+                "Next visit: Watch for how Ms. Rodriguez uses exit ticket data to differentiate the following day's warm-up or instructional grouping (SBP Element: Planning for student needs).",
+                "Evidence to look for: Are probing questions distributed equitably across student demographics \u2014 consistent with Marzano's high-expectations elements in Conditions for Learning?"
             ]
         },
         2: {
@@ -481,23 +509,23 @@
             slug: "ELA-SocraticSeminar",
             text: "Mr. Okonkwo arranged desks in a circle for a Socratic Seminar on 'The Great Gatsby.' He opened by reminding students of discussion norms posted on the wall and asked a provocative text-dependent question: 'Is Gatsby's dream admirable or delusional?' Students began discussing without prompting; he sat outside the circle and took observational notes. Over 18 minutes, 14 of 22 students spoke at least once. Several students built on each other's ideas using textual evidence. Three students dominated; two said nothing. Mr. Okonkwo intervened twice—once to redirect an off-topic comment, once to invite a quiet student with 'Jaylen, you marked something in chapter 5—would you share it?' The seminar closed with students doing a written reflection. Mr. Okonkwo did not share his own opinion. Classroom norms were evident; the physical environment included student-created anchor charts on literary devices.",
             ftem: [
-                { domain: "F", label: "Foundation", score: 3, level: "Proficient", color: "blue", justification: "Discussion norms visible; physical environment supports student ownership.", evidence: ["reminding students of discussion norms posted on the wall", "student-created anchor charts on literary devices"] },
-                { domain: "T", label: "Teaching", score: 3, level: "Proficient", color: "green", justification: "Provocative text-dependent question drove inquiry; teacher maintained facilitative stance.", evidence: ["Is Gatsby's dream admirable or delusional?", "He sat outside the circle and took observational notes"] },
-                { domain: "E", label: "Engagement", score: 2, level: "Developing", color: "purple", justification: "Participation was uneven; three students dominated while two were silent; teacher intervention was limited.", evidence: ["14 of 22 students spoke at least once", "Three students dominated; two said nothing"] },
-                { domain: "M", label: "Management", score: 3, level: "Proficient", color: "orange", justification: "Seminar structure maintained; two targeted redirections; reflection closure used.", evidence: ["intervened twice—once to redirect an off-topic comment", "students doing a written reflection"] }
+                { domain: "SBP", label: "Standards-Based Planning", score: 3, level: "Applying", color: "blue", justification: "Provocative text-dependent question aligned to standard; discussion norms pre-established and visible; written reflection closure aligned to learning target.", evidence: ["'Is Gatsby's dream admirable or delusional?' (standards-aligned text-dependent question)", "students doing a written reflection (closure aligned to planning)"] },
+                { domain: "SBI", label: "Standards-Based Instruction", score: 3, level: "Applying", color: "green", justification: "Facilitative stance maintained throughout; invited a quiet student with a targeted question; 14/22 students spoke (64%) \u2014 majority achieved the desired discourse effect, but not yet 91%.", evidence: ["He sat outside the circle and took observational notes", "'Jaylen, you marked something in chapter 5 \u2014 would you share it?'"] },
+                { domain: "CFL", label: "Conditions for Learning", score: 2, level: "Developing", color: "purple", justification: "Discussion norms visible; student-created anchor charts present; however, participation was uneven \u2014 three students dominated, two were silent \u2014 indicating conditions for equitable discourse were not yet producing the desired effect for all students.", evidence: ["14 of 22 students spoke at least once", "Three students dominated; two said nothing"] },
+                { domain: "PR", label: "Professional Responsibilities", score: 3, level: "Applying", color: "orange", justification: "Teacher's deliberate neutrality reflects strong reflective practice; observational notes during the seminar demonstrate data collection for post-conference reflection.", evidence: ["Mr. Okonkwo did not share his own opinion", "He sat outside the circle and took observational notes"] }
             ],
             tips: [
-                "Before the next seminar, co-create a participation tracker with students (e.g., a talking chip or tally) so the class self-monitors equity of voice—this builds metacognition and reduces teacher intervention.",
-                "For the three silent students, consider a structured pre-seminar write (2–3 sentences) so they enter the discussion with prepared ideas they feel confident sharing.",
-                "Your restraint in not sharing your opinion is pedagogically strong. Debrief this choice explicitly with students so they internalize why teacher neutrality empowers student thinking."
+                "Before the next seminar, co-create a participation tracker with students (talking chips, tally marks, or a simple seating chart) so the class self-monitors equity of voice \u2014 this builds metacognition and reduces the need for teacher intervention, supporting the Conditions for Learning domain.",
+                "For the three silent students, consider a structured pre-seminar write (2\u20133 sentences) so they enter the discussion with prepared ideas \u2014 this is a Standards-Based Planning move that changes Conditions for Learning outcomes.",
+                "Your restraint in not sharing your own interpretation is pedagogically strong. Debrief this choice explicitly with students so they internalize why teacher neutrality empowers student thinking \u2014 this also models the Professional Responsibilities element of Reflecting on Teaching with students."
             ],
             starters: [
-                "Reflect on the seminar from your vantage point outside the circle—what patterns did you notice in who was speaking, and what felt unresolved?",
-                "You chose not to share your own interpretation of Gatsby. Tell me about that decision and how students responded to your silence."
+                "Reflect on the seminar from your vantage point outside the circle \u2014 what participation patterns did you observe, and how do those patterns connect to your Conditions for Learning goals?",
+                "You chose not to share your interpretation of Gatsby. Tell me about that decision and how you plan to use your observational notes to adjust the next seminar's structure."
             ],
             evidence: [
-                "Next visit: Track individual student participation with a seating chart tally to assess whether seminar equity improves.",
-                "Evidence to look for: Does Mr. Okonkwo develop a strategy to draw in consistently silent students before the discussion begins?"
+                "Next visit: Use a seating chart tally to track individual student participation and assess whether Conditions for Learning interventions improve discourse equity.",
+                "Evidence to look for: Does Mr. Okonkwo incorporate a pre-seminar structured write into his Standards-Based Planning to increase student readiness and equitable participation?"
             ]
         },
         3: {
@@ -505,32 +533,32 @@
             slug: "Science-LabInquiry",
             text: "Ms. Patel launched a density lab with a brief 5-minute demonstration of floating vs. sinking objects. She then distributed materials and a lab sheet with guiding questions but no step-by-step instructions, asking students to design their own procedure. Groups of 3–4 worked for 25 minutes. Ms. Patel circulated, asking groups to explain their reasoning and pushing back on surface-level answers ('What evidence do you have for that claim?'). One group's procedure failed and she encouraged them to revise rather than giving them the answer. Student discourse was scientific and on-task. She paused the class twice for 'share-outs' where groups reported findings. In the final 10 minutes, students completed a structured argument graphic organizer. Safety goggles were worn; materials were managed well. The room was set up in advance; groups transitioned to cleanup efficiently in the last 2 minutes.",
             ftem: [
-                { domain: "F", label: "Foundation", score: 3, level: "Proficient", color: "blue", justification: "Lab environment safe and organized; student agency honored through open-ended design.", evidence: ["Safety goggles were worn; materials were managed well", "no step-by-step instructions, asking students to design their own procedure"] },
-                { domain: "T", label: "Teaching", score: 4, level: "Distinguished", color: "green", justification: "Inquiry design with productive struggle; targeted questioning; share-outs structured collective sense-making.", evidence: ["pushing back on surface-level answers: What evidence do you have for that claim?", "encouraged them to revise rather than giving them the answer"] },
-                { domain: "E", label: "Engagement", score: 3, level: "Proficient", color: "purple", justification: "Groups on-task with scientific discourse; structured graphic organizer ensured synthesis.", evidence: ["Student discourse was scientific and on-task", "students completed a structured argument graphic organizer"] },
-                { domain: "M", label: "Management", score: 4, level: "Distinguished", color: "orange", justification: "Materials pre-staged; transitions efficient; pacing balanced exploration and closure.", evidence: ["The room was set up in advance", "groups transitioned to cleanup efficiently in the last 2 minutes"] }
+                { domain: "SBP", label: "Standards-Based Planning", score: 4, level: "Innovating", color: "blue", justification: "Open-ended inquiry design requires students to design their own procedure \u2014 a standards-aligned cognitively complex task. Pre-staged materials and guiding questions demonstrate rigorous planning. Evidence suggests 91%+ of students were on-task and productively engaged.", evidence: ["a lab sheet with guiding questions but no step-by-step instructions, asking students to design their own procedure", "The room was set up in advance"] },
+                { domain: "SBI", label: "Standards-Based Instruction", score: 4, level: "Innovating", color: "green", justification: "Questioning pushed students to higher-order thinking; refused to give the answer when a group's procedure failed (productive struggle); share-outs structured collective sense-making. Student discourse was scientific and on-task throughout.", evidence: ["'What evidence do you have for that claim?' \u2014 pushing back on surface-level answers", "encouraged them to revise rather than giving them the answer"] },
+                { domain: "CFL", label: "Conditions for Learning", score: 3, level: "Applying", color: "purple", justification: "Lab environment safe and organized; group discourse on-task; structured graphic organizer ensured synthesis. Transitions to cleanup efficient.", evidence: ["Safety goggles were worn; materials were managed well", "Student discourse was scientific and on-task"] },
+                { domain: "PR", label: "Professional Responsibilities", score: 3, level: "Applying", color: "orange", justification: "Two strategic whole-class pause-and-share moments demonstrate reflection-in-action; use of a structured argument graphic organizer shows alignment between instruction and formative assessment planning.", evidence: ["She paused the class twice for 'share-outs' where groups reported findings", "students completed a structured argument graphic organizer"] }
             ],
             tips: [
-                "The productive struggle moment (encouraging revision instead of giving the answer) is a high-leverage move. Name it explicitly for students: 'I'm not giving you the answer because this struggle is where the learning happens.'",
-                "Consider a brief protocol for share-outs (e.g., 'What did you find? What surprised you? What questions do you still have?') to make the collective sense-making more structured and transferable.",
-                "Your questioning was strong. Document 3–5 go-to inquiry prompts ('What evidence supports that?' / 'How could you test that idea?') in your lesson plan so these become habitual and consistent across all groups."
+                "The productive struggle moment \u2014 encouraging revision rather than giving the answer \u2014 is a high-leverage Innovating move in Standards-Based Instruction. Name it explicitly for students: 'I'm not answering because this struggle is where the learning happens.' This metacognitive move builds student self-regulation.",
+                "Consider a consistent protocol for share-outs ('What did you find? What surprised you? What questions remain?') to make the collective sense-making more transferable across inquiry labs \u2014 this strengthens Standards-Based Planning by creating a replicable structure.",
+                "Your questioning was strong. Document your 3\u20135 go-to inquiry prompts (e.g., 'What evidence supports that claim?' / 'How could you test that hypothesis?') in your lesson plans so these become consistent across all groups \u2014 an Applying-to-Innovating growth move."
             ],
             starters: [
-                "Tell me about the moment when that group's procedure failed—what were you thinking, and how did you decide to respond the way you did?",
-                "Your questioning pushed groups beyond surface answers. How do you decide in the moment when to push and when to affirm?"
+                "Tell me about the moment when that group's procedure failed \u2014 what were you thinking, and how did you decide to encourage revision rather than redirect? What did you observe in their evidence of learning?",
+                "Your share-outs were strategic pauses. How do you plan to use what groups reported as evidence of learning in your next Standards-Based Planning cycle?"
             ],
             evidence: [
-                "Next visit: Observe how Ms. Patel structures the share-out protocol and whether it becomes more consistent across groups.",
-                "Evidence to look for: Does student-to-student questioning emerge, or does discourse route primarily through the teacher?"
+                "Next visit: Observe how Ms. Patel structures the share-out protocol and whether a consistent student evidence structure emerges across groups (SBI element: helping students process new information).",
+                "Evidence to look for: Does student-to-student questioning emerge, or does discourse route primarily through the teacher? Tracking this helps assess progress toward Innovating in Conditions for Learning."
             ]
         }
     };
 
     const INSIGHTS = {
-        1: '💡 <strong>Tip:</strong> Choose a built-in sample or paste your own note. The more specific the observation, the richer the feedback.',
-        2: '⚡ <strong>Analyzing:</strong> Copilot is matching your observation to FTEM elements and generating evidence-based feedback...',
-        3: '✏️ <strong>Edit freely:</strong> All outputs are editable—customize scores, tips, and starters before sharing with your teacher.',
-        4: '📤 <strong>Export:</strong> Copy your coaching pack as text or download as JSON to paste into your coaching notes system.'
+        1: '\uD83D\uDCA1 <strong>Tip:</strong> Choose a sample or paste your own observation note. The tool matches observable teacher behaviors and student evidence to the 23 Marzano FTEM elements.',
+        2: '\u26A1 <strong>Analyzing:</strong> Copilot is matching your observation to the Marzano FTEM domains and scoring against the 5-point growth scale...',
+        3: '\u270F\uFE0F <strong>Edit freely:</strong> All outputs are editable \u2014 customize domain scores, coaching tips, and conversation starters before sharing. Remember: scores should reflect student evidence, not just teacher actions.',
+        4: '\uD83D\uDCE4 <strong>Export:</strong> Copy your coaching pack as text or download as JSON to paste into your coaching notes system.'
     };
 
     const DOMAIN_COLORS = {
@@ -541,10 +569,19 @@
     };
 
     const SCORE_COLORS = {
+        0: 'bg-gray-100 text-gray-600',
         1: 'bg-red-100 text-red-700',
         2: 'bg-amber-100 text-amber-700',
         3: 'bg-blue-100 text-blue-700',
         4: 'bg-green-100 text-green-700'
+    };
+
+    const SCORE_LABELS = {
+        0: 'Not Using',
+        1: 'Beginning',
+        2: 'Developing',
+        3: 'Applying',
+        4: 'Innovating'
     };
 
     /* ===== STATE ===== */
@@ -594,7 +631,6 @@
     /* ===== STEP MANAGEMENT ===== */
     function setStep(step) {
         currentStep = step;
-        // Update step tracker
         document.querySelectorAll('.step-btn').forEach(btn => {
             const s = parseInt(btn.dataset.step);
             const badge = btn.querySelector('span:first-child');
@@ -612,18 +648,15 @@
             }
         });
 
-        // Show/hide sections
         step1.classList.toggle('hidden', step !== 1);
         step2.classList.toggle('hidden', step !== 2);
         step3.classList.toggle('hidden', step !== 3);
         stickyExport.classList.toggle('visible', step >= 3);
 
-        // Update insight
         if (insightCard) {
             insightCard.innerHTML = INSIGHTS[Math.min(step, 4)];
         }
 
-        // Scroll center panel to top
         $('center-panel').scrollTop = 0;
     }
 
@@ -656,7 +689,6 @@
             analyzeBtn.classList.add('flex');
         }
         setStep(1);
-        // Highlight active sample
         document.querySelectorAll('.sample-btn, .sample-btn-m').forEach(b => {
             b.classList.toggle('ring-2', b.dataset.sample === String(key));
             b.classList.toggle('ring-brand-400', b.dataset.sample === String(key));
@@ -681,7 +713,6 @@
         steps.forEach((s, i) => {
             setTimeout(() => {
                 s.classList.add('visible');
-                // After appearing, mark as complete
                 setTimeout(() => {
                     const icon = s.querySelector('.step-icon');
                     icon.innerHTML = '<svg class="w-3.5 h-3.5 text-green-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>';
@@ -691,10 +722,8 @@
             }, i * 400);
         });
 
-        // After all steps complete, move to review
         setTimeout(() => {
             if (isCustom) {
-                // Use sample 1 as fallback for custom text
                 currentData = JSON.parse(JSON.stringify(SAMPLES[1]));
                 currentData.name = "Custom Observation";
                 currentData.slug = "Custom";
@@ -710,10 +739,8 @@
 
     /* ===== RENDER REVIEW ===== */
     function renderReview() {
-        // Sample name
-        $('sample-name-display').textContent = currentData.name + (isCustom ? ' — outputs are illustrative' : '');
+        $('sample-name-display').textContent = currentData.name + (isCustom ? ' \u2014 outputs are illustrative' : '');
 
-        // FTEM Cards
         const cardsContainer = $('ftem-cards');
         cardsContainer.innerHTML = '';
         currentData.ftem.forEach((item, idx) => {
@@ -725,10 +752,10 @@
             card.innerHTML = `
                 <div class="flex items-center justify-between mb-2">
                     <div class="flex items-center gap-2">
-                        <span class="inline-flex items-center justify-center w-8 h-8 rounded-lg ${colors.badge} text-sm font-bold">${item.domain}</span>
+                        <span class="inline-flex items-center justify-center w-9 h-8 rounded-lg ${colors.badge} text-xs font-bold">${item.domain}</span>
                         <span class="font-semibold text-sm text-txt-800">${item.label}</span>
                     </div>
-                    <span class="px-2.5 py-1 rounded-lg text-xs font-semibold ${scoreColor} tabular-nums">Score: ${item.score} – ${item.level}</span>
+                    <span class="px-2.5 py-1 rounded-lg text-xs font-semibold ${scoreColor} tabular-nums" title="Marzano 5-Point Growth Scale (0=Not Using)">Score: ${item.score} \u2013 ${item.level}</span>
                 </div>
                 <p class="text-sm text-txt-700 mb-2" contenteditable="true" aria-label="Edit ${item.label} justification">${item.justification}</p>
                 <div class="space-y-1.5">
@@ -738,11 +765,8 @@
             cardsContainer.appendChild(card);
         });
 
-        // Tips
         renderTips();
-        // Starters
         renderStarters();
-        // Evidence
         renderEvidence();
 
         recreateIcons();
@@ -764,7 +788,6 @@
             `;
             container.appendChild(div);
         });
-        // Bind delete buttons
         container.querySelectorAll('.delete-tip-btn').forEach(btn => {
             btn.addEventListener('click', function() {
                 const i = parseInt(this.dataset.tipidx);
@@ -814,7 +837,6 @@
 
     /* ===== EXPORT FUNCTIONS ===== */
     function gatherCurrentData() {
-        // Read editable fields back into currentData
         const cards = $('ftem-cards').querySelectorAll('[contenteditable="true"]');
         let ci = 0;
         currentData.ftem.forEach((item, idx) => {
@@ -826,50 +848,59 @@
                 return text;
             });
         });
-        // Tips
         const tipEls = $('tips-container').querySelectorAll('[contenteditable="true"]');
         currentData.tips = Array.from(tipEls).map(el => el.textContent.trim());
-        // Starters
         const starterEls = $('starters-container').querySelectorAll('[contenteditable="true"]');
         currentData.starters = Array.from(starterEls).map(el => el.textContent.trim());
-        // Evidence
         const evidenceEls = $('evidence-container').querySelectorAll('[contenteditable="true"]');
         currentData.evidence = Array.from(evidenceEls).map(el => el.textContent.trim());
     }
 
+    const DOMAIN_KEYS = {
+        "SBP": "standards_based_planning",
+        "SBI": "standards_based_instruction",
+        "CFL": "conditions_for_learning",
+        "PR": "professional_responsibilities"
+    };
+
     function copyAsText() {
         gatherCurrentData();
-        let text = `FTEM COACHING PACK — ${currentData.name}\n`;
-        text += `${'='.repeat(50)}\n\n`;
+        let text = `FTEM COACHING PACK \u2014 ${currentData.name}\n`;
+        text += `Florida Teacher Evaluation Model (Marzano Framework)\n`;
+        text += `${'='.repeat(55)}\n\n`;
         text += `OBSERVATION NOTE:\n${currentData.text}\n\n`;
-        text += `FTEM ANALYSIS:\n`;
+        text += `MARZANO FTEM ANALYSIS (5-Point Growth Scale: 0=Not Using, 1=Beginning, 2=Developing, 3=Applying, 4=Innovating):\n`;
         currentData.ftem.forEach(f => {
-            text += `\n[${f.domain}] ${f.label} — Score: ${f.score}/4 (${f.level})\n`;
+            text += `\n[${f.domain}] ${f.label} \u2014 Score: ${f.score}/4 (${f.level})\n`;
             text += `  ${f.justification}\n`;
-            f.evidence.forEach(e => { text += `  • "${e}"\n`; });
+            f.evidence.forEach(e => { text += `  \u2022 "${e}"\n`; });
         });
         text += `\nCOACHING TIPS:\n`;
         currentData.tips.forEach((t, i) => { text += `${i+1}. ${t}\n`; });
         text += `\nCONVERSATION STARTERS:\n`;
         currentData.starters.forEach((s, i) => { text += `${i+1}. ${s}\n`; });
         text += `\nEVIDENCE PROMPTS:\n`;
-        currentData.evidence.forEach((e, i) => { text += `• ${e}\n`; });
-        text += `\n---\nGenerated by FTEM Coach (Demo) | Conference 2026`;
+        currentData.evidence.forEach((e, i) => { text += `\u2022 ${e}\n`; });
+        text += `\n---\nGenerated by FTEM Coach (Demo) | Florida Teacher Evaluation Model (Marzano Framework) | Conference 2026`;
 
-        navigator.clipboard.writeText(text).then(() => showToast('Coaching pack copied to clipboard!')).catch(() => showToast('Copy failed — try again'));
+        navigator.clipboard.writeText(text).then(() => showToast('Coaching pack copied to clipboard!')).catch(() => showToast('Copy failed \u2014 try again'));
     }
 
     function exportJSON() {
         gatherCurrentData();
         const exportObj = {
             tool: "FTEM Coach (Demo)",
+            framework: "Florida Teacher Evaluation Model \u2014 Marzano Focused Teacher Evaluation Framework",
+            scale: "Marzano 5-Point Growth Scale: 0=Not Using, 1=Beginning, 2=Developing, 3=Applying, 4=Innovating",
             generatedAt: new Date().toISOString(),
             sampleName: currentData.name,
             observationNote: currentData.text,
             ftemAnalysis: currentData.ftem.map(f => ({
-                domain: f.domain,
-                label: f.label,
+                domain_key: DOMAIN_KEYS[f.domain] || f.domain,
+                domain_abbreviation: f.domain,
+                domain_name: f.label,
                 score: f.score,
+                score_label: f.score + " \u2013 " + f.level,
                 level: f.level,
                 justification: f.justification,
                 evidence: f.evidence
@@ -908,7 +939,6 @@
         document.querySelectorAll('.sample-btn, .sample-btn-m').forEach(b => {
             b.classList.remove('ring-2', 'ring-brand-400');
         });
-        // Reset analysis step visuals
         document.querySelectorAll('#analysis-steps .analysis-step').forEach(s => {
             s.classList.remove('visible');
             const icon = s.querySelector('.step-icon');
@@ -921,23 +951,19 @@
 
     /* ===== EVENT BINDINGS ===== */
 
-    // Sample buttons (sidebar)
     document.querySelectorAll('.sample-btn').forEach(btn => {
         btn.addEventListener('click', () => loadSample(btn.dataset.sample));
     });
 
-    // Sample buttons (mobile center)
     document.querySelectorAll('.sample-btn-m').forEach(btn => {
         btn.addEventListener('click', () => loadSample(btn.dataset.sample));
     });
 
-    // Textarea input
     noteTextarea.addEventListener('input', function() {
         updateWordCount(this.value);
         updateCharCount();
     });
 
-    // Analyze button
     analyzeBtn.addEventListener('click', function() {
         if (isCustom && noteTextarea.value.trim().length < 20) {
             showToast('Please enter a longer observation note');
@@ -946,13 +972,11 @@
         runAnalysis();
     });
 
-    // Export buttons
     $('copy-btn').addEventListener('click', copyAsText);
     $('json-btn').addEventListener('click', exportJSON);
     $('print-btn').addEventListener('click', () => window.print());
     $('reset-btn').addEventListener('click', resetAll);
 
-    // Reset section buttons
     $('reset-tips-btn').addEventListener('click', function() {
         if (originalData) { currentData.tips = [...originalData.tips]; renderTips(); showToast('Tips reset to original'); }
     });
@@ -963,13 +987,11 @@
         if (originalData) { currentData.evidence = [...originalData.evidence]; renderEvidence(); showToast('Evidence prompts reset'); }
     });
 
-    // Add tip
     $('add-tip-btn').addEventListener('click', function() {
-        currentData.tips.push('New coaching tip — click to edit.');
+        currentData.tips.push('New coaching tip \u2014 click to edit.');
         renderTips();
     });
 
-    // About FTEM toggle
     $('about-toggle').addEventListener('click', function() {
         const content = $('about-content');
         const chevron = $('about-chevron');
@@ -978,7 +1000,6 @@
         chevron.style.transform = isOpen ? 'rotate(180deg)' : 'rotate(0)';
     });
 
-    // Mobile menu
     $('mobile-menu-btn').addEventListener('click', function() {
         const sidebar = $('mobile-sidebar');
         sidebar.style.display = 'flex';
@@ -990,7 +1011,6 @@
         sidebar.classList.remove('open');
     });
 
-    // Step buttons (allow navigating back)
     document.querySelectorAll('.step-btn').forEach(btn => {
         btn.addEventListener('click', function() {
             const targetStep = parseInt(this.dataset.step);
@@ -1001,7 +1021,6 @@
         });
     });
 
-    // Initialize
     setStep(1);
     recreateIcons();
 
